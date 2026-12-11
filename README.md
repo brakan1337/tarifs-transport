@@ -8,9 +8,7 @@ Moteur de tarification d'un transporteur de messagerie : le commercial saisit un
 
 ![Écran de devis](docs/nouveau-devis.jpg)
 
-## Le brief
-
-> Ce projet est un cas d'étude. Le client est fictif ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Un transporteur régional basé à Mont-de-Marsan calcule ses devis à la main, dans un tableur. Les erreurs sont fréquentes : mauvaise grille après un changement de tarif, surcharge gazole appliquée aux options, totaux qui ne tombent pas juste.
 
